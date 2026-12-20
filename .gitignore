@@ -1,0 +1,11 @@
+/build-engine/
+/dist/
+/models/
+/test-results/
+/bench-results/
+*.part
+*.pdb
+*.obj
+*.gguf
+*.exe
+*.dll
